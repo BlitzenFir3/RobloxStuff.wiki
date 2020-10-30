@@ -13,3 +13,6 @@ Last time I checked I hade about 52 scripts I might add more.
 Also a few disclaimers some of them only work with synapse or krnl.
 Some of the scripts are troll scripts so feel free to implement them in your own scripts also I didn't make any of these scripts so credits to the creators.
 **Well have fun and happy exploiting lmao**
+***
+## Games
+Well I also have games in my repo and your probably wondering how
